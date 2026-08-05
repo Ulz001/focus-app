@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">XingZhe</string>
+    <string name="title_activity_main">XingZhe</string>
+    <string name="package_name">com.xingzhe.focus</string>
+    <string name="custom_url_scheme">com.xingzhe.focus</string>
+</resources>
